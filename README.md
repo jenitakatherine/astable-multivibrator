@@ -2,7 +2,6 @@
 # DESIGN AND SIMULATION OF ASTABLE MULTIVIBRATOR USING NE555 TIMER
 
 ## AIM:
-
 To design and test Astable and Monostable Multivibrator circuits using the NE555 timer IC and verify their output waveforms.
 
 ## APPARATUS REQUIRED:
